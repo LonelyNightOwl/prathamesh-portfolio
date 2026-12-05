@@ -37,8 +37,6 @@ export default function AboutSection({ preview = false }: { preview?: boolean })
               My interests stretch across AI, Engineering, Product development and Business strategy. 
               From building intelligent enterprise solutions to exploring complex business problems, 
               I enjoy moving between disciplines and connecting ideas that others might see as separate.
-            </p>
-            <p>
               I believe in thinking independently, questioning conventions and pursuing ideas beyond familiar boundaries.
             </p>
             <p>
