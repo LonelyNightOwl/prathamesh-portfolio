@@ -2,7 +2,6 @@ import { useEffect, useRef } from "react";
 import { ArrowUpRight, X } from "lucide-react";
 import ExternalLink from "../../components/ExternalLink";
 import { projects, type Project } from "../../data/portfolio";
-import { SpotlightArtwork } from "./ProjectVisuals";
 
 interface ProjectDetailDialogProps {
   project: Project;
@@ -49,9 +48,17 @@ export default function ProjectDetailDialog({ project, onClose }: ProjectDetailD
           </button>
         </header>
         <p className="project-detail-category">{project.category}</p>
-        <h2 id="project-detail-title">{project.name}</h2>
-        <div className="project-detail-artwork">
-          <SpotlightArtwork project={project} />
+        <div className="project-detail-title-row">
+          <h2 id="project-detail-title">{project.name}</h2>
+          {projectLinks.length > 0 && (
+            <nav className="project-detail-links project-detail-links--top" aria-label="Project links">
+              {projectLinks.map(({ href, label }) => (
+                <ExternalLink href={href} key={label}>
+                  {label}<ArrowUpRight size={14} />
+                </ExternalLink>
+              ))}
+            </nav>
+          )}
         </div>
 
         <section className="project-detail-block">
@@ -141,15 +148,6 @@ export default function ProjectDetailDialog({ project, onClose }: ProjectDetailD
         )}
         {project.details?.technologyNote && (
           <p className="project-detail-technology-note">{project.details.technologyNote}</p>
-        )}
-        {projectLinks.length > 0 && (
-          <nav className="project-detail-links" aria-label="Project links">
-            {projectLinks.map(({ href, label }) => (
-              <ExternalLink href={href} key={label}>
-                {label}<ArrowUpRight size={14} />
-              </ExternalLink>
-            ))}
-          </nav>
         )}
       </div>
     </dialog>

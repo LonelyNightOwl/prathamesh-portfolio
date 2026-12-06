@@ -30,11 +30,10 @@ export default function AboutSection({ preview = false }: { preview?: boolean })
           </div>
           <div className="about-body">
             <p>
-              I&apos;m an Electronics and Communication Engineering student
-              driven by an insatiable curiosity for how things work, why they matter and how they can be made better.
+              I&apos;m an Engineer driven by an insatiable curiosity for how things work, why they matter and how they can be made better.
             </p>
             <p>
-              My interests stretch across AI, Engineering, Product development and Business strategy. 
+              My interests stretch across AI, Product development and Business strategy. 
               From building intelligent enterprise solutions to exploring complex business problems, 
               I enjoy moving between disciplines and connecting ideas that others might see as separate.
               I believe in thinking independently, questioning conventions and pursuing ideas beyond familiar boundaries.

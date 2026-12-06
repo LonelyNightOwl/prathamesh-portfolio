@@ -96,9 +96,6 @@ function ProjectSpotlight({
             {project.details?.technologyNote ?? "No confirmed technology stack listed."}
           </span>
         )}
-        <button className="archive-spotlight-case-study" type="button" onClick={onOpen}>
-          Explore case study <ArrowUpRight size={14} />
-        </button>
       </div>
     </aside>
   );
@@ -165,7 +162,9 @@ export default function ProjectsSection() {
                 <span className="archive-featured-title">{project.name}</span>
                 <span className="archive-featured-description">{project.description}</span>
                 <FeaturedArtwork kind={artwork} />
-                <span className="archive-featured-arrow"><ArrowUpRight size={16} /></span>
+                <span className="archive-featured-arrow">
+                  Explore case study <ArrowUpRight size={14} />
+                </span>
               </button>
             ))}
           </div>
