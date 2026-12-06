@@ -22,7 +22,7 @@ export function ArchivePlanet() {
   );
 }
 
-export function FeaturedArtwork({ kind }: { kind: "kyb" | "bank" | "mercury" | "diligence" }) {
+export function FeaturedArtwork({ kind }: { kind: "kyb" | "bank" | "mercury" | "diligence" | "pricing" | "cloud" }) {
   if (kind === "kyb") {
     return (
       <span className="featured-art featured-art--kyb" aria-hidden="true">
@@ -51,6 +51,29 @@ export function FeaturedArtwork({ kind }: { kind: "kyb" | "bank" | "mercury" | "
         <span className="mercury-grid" />
         <i /><i /><i /><i />
         <span className="mercury-trend" />
+      </span>
+    );
+  }
+  if (kind === "pricing") {
+    return (
+      <span className="featured-art featured-art--pricing" aria-hidden="true">
+        <span className="pricing-grid" />
+        <i /><i /><i /><i />
+        <span className="pricing-trend" />
+      </span>
+    );
+  }
+  if (kind === "cloud") {
+    return (
+      <span className="featured-art featured-art--cloud" aria-hidden="true">
+        <span className="advisor-link advisor-link--one" />
+        <span className="advisor-link advisor-link--two" />
+        <span className="advisor-link advisor-link--three" />
+        <span className="advisor-node advisor-node--center" />
+        <span className="advisor-node advisor-node--top" />
+        <span className="advisor-node advisor-node--left" />
+        <span className="advisor-node advisor-node--right" />
+        <span className="advisor-node advisor-node--bottom" />
       </span>
     );
   }

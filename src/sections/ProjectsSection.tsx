@@ -18,7 +18,7 @@ const projectCategories = [
 
 const filters = ["All Projects", ...projectCategories] as const;
 type ProjectFilter = (typeof filters)[number];
-type FeaturedArtworkKind = "kyb" | "bank" | "mercury" | "diligence";
+type FeaturedArtworkKind = "kyb" | "bank" | "pricing" | "cloud";
 
 const featuredProjects: {
   project: Project;
@@ -27,8 +27,8 @@ const featuredProjects: {
 }[] = [
   { project: projects[0], categoryLabel: "AGENTIC AI", artwork: "kyb" },
   { project: projects[1], categoryLabel: "FINTECH AI", artwork: "bank" },
-  { project: projects[2], categoryLabel: "MERCHANT AI", artwork: "mercury" },
-  { project: projects[8], categoryLabel: "INVESTMENT AI", artwork: "diligence" },
+  { project: projects[5], categoryLabel: "PRICING INTELLIGENCE", artwork: "pricing" },
+  { project: projects[6], categoryLabel: "SOLUTION ADVISORY", artwork: "cloud" },
 ];
 
 function domainLabel(category: Project["category"]) {

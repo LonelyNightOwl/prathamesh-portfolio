@@ -141,7 +141,12 @@ export const projects: Project[] = [
         { title: "Human review", description: "Supports approval, rejection, Enhanced Due Diligence escalation or manual verification." },
       ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: "https://kyb360-a4g7a4cfg6dvdvcx.eastus2-01.azurewebsites.net/",
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -168,7 +173,12 @@ export const projects: Project[] = [
         { title: "Customer review", description: "Consolidates results for human approval, rejection or escalation." },
       ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: "https://microsoft-agent-factory.azurewebsites.net/solutions/bankos-cip",
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -192,7 +202,12 @@ export const projects: Project[] = [
       ],
       association: "Razorpay AI Buildathon 2026",
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: "https://github.com/LonelyNightOwl/Mercury",
+      demo: null,
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -237,11 +252,16 @@ export const projects: Project[] = [
     }
   ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: "https://legal-os.azurewebsites.net/login/",
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
-    name: "TelecomOS",
+    name: "RIA - Telecom Intelligence",
     description: "AI customer intelligence platform that analyses telecom complaint patterns, priority and historical signals to identify churn risk and prioritise retention work.",
     visual: "telecom",
     technologies: [
@@ -258,7 +278,12 @@ export const projects: Project[] = [
         { title: "Retention intelligence", description: "Helps service teams prioritise complaint resolution and retention strategies by churn risk." },
       ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: "https://ria-telecomintelligence-f2gvh3cfc7dce0gs.eastus2-01.azurewebsites.net/login?next=%2Fdashboard",
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -278,7 +303,12 @@ export const projects: Project[] = [
         { title: "Price optimisation", description: "Analyses 12 months of monthly price, revenue and unit data to recommend increasing, reducing or retaining prices." },
       ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: "https://priceiq-eyg2ahcnenaehfgc.eastus2-01.azurewebsites.net/",
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -299,7 +329,12 @@ export const projects: Project[] = [
         { title: "Pricing intelligence", description: "Uses Microsoft's retail pricing information to estimate application running costs." },
       ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: "https://azure-solution-advisor-bmc0g7btcudsaqa9.eastus2-01.azurewebsites.net/",
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -321,7 +356,12 @@ export const projects: Project[] = [
         { title: "Price optimisation agent", description: "Compares available discounts and card offers to recommend a coupon and payment-card combination." },
       ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: "https://ecommerce-chatbot-hgeyh8gnaffgdzfd.eastus-01.azurewebsites.net/",
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -344,7 +384,12 @@ export const projects: Project[] = [
         { title: "Research synthesis", description: "Generates structured executive summaries for document-based investigations." },
       ],
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: "https://github.com/LonelyNightOwl/DiligenceOS",
+      demo: null,
+      caseStudy: null,
+      documentation: null,
+    },
   },
   {
     category: "AI & Agentic Systems",
@@ -466,7 +511,12 @@ technologies: [
       ],
       technologyNote: "No specific software stack has been confirmed.",
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: null,
+      caseStudy: "https://drive.google.com/file/d/1rA0i8C4hNZoZFN6lyEgdiFf34PmIQU-o/view?usp=sharing",
+      documentation: null,
+    },
   },
   {
     category: "Business, Finance & Strategy",
@@ -492,7 +542,12 @@ technologies: [
       ],
       technologyNote: "Specific software stack has not been confirmed.",
     },
-    links: { github: null, demo: null, caseStudy: null, documentation: null },
+    links: {
+      github: null,
+      demo: null,
+      caseStudy: "https://docs.google.com/document/d/14e5-Qki6NpttQL_-Wg8AQiGECKlAHkeX/edit?usp=sharing&ouid=107938190574526789749&rtpof=true&sd=true",
+      documentation: null,
+    },
   },
 ];
 

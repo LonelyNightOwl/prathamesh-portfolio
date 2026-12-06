@@ -522,6 +522,121 @@
 .featured-art--mercury > i:nth-of-type(3) { height: 73%; }
 .featured-art--mercury > i:nth-of-type(4) { height: 94%; }
 
+.featured-art--pricing {
+  right: 4%;
+  bottom: 0;
+  width: 55%;
+  height: 63%;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 14px 14px;
+}
+
+.pricing-grid {
+  position: absolute;
+  inset: 15% 2% 10%;
+  background-image: linear-gradient(rgba(232, 139, 99, 0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(232, 139, 99, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+  mask-image: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+}
+
+.featured-art--pricing > i {
+  z-index: 1;
+  width: 15%;
+  height: 35%;
+  background: linear-gradient(0deg, rgba(232, 139, 99, 0.24), #f09a6d);
+  box-shadow: 0 0 16px rgba(232, 139, 99, 0.24);
+  transform: skewY(-12deg);
+}
+
+.featured-art--pricing > i:nth-of-type(2) { height: 52%; }
+.featured-art--pricing > i:nth-of-type(3) { height: 72%; }
+.featured-art--pricing > i:nth-of-type(4) { height: 91%; }
+
+.pricing-trend {
+  position: absolute;
+  z-index: 2;
+  right: 4%;
+  bottom: 14%;
+  width: 88%;
+  height: 45%;
+  border-top: 1px solid rgba(232, 139, 99, 0.75);
+  transform: skewY(-28deg);
+}
+
+.featured-art--cloud {
+  right: 2%;
+  bottom: 2%;
+  width: 55%;
+  height: 65%;
+}
+
+.advisor-link {
+  position: absolute;
+  width: 43%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(232, 139, 99, 0.72), transparent);
+  transform-origin: left center;
+}
+
+.advisor-link--one {
+  top: 46%;
+  left: 47%;
+  transform: rotate(-48deg);
+}
+
+.advisor-link--two {
+  top: 49%;
+  left: 47%;
+  transform: rotate(0);
+}
+
+.advisor-link--three {
+  top: 51%;
+  left: 47%;
+  transform: rotate(48deg);
+}
+
+.advisor-node {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  border: 1px solid rgba(232, 139, 99, 0.8);
+  border-radius: 50%;
+  background: #171412;
+  box-shadow: 0 0 12px rgba(232, 139, 99, 0.24);
+}
+
+.advisor-node--center {
+  top: 44%;
+  left: 43%;
+  width: 20px;
+  height: 20px;
+  background: var(--accent);
+}
+
+.advisor-node--top {
+  top: 8%;
+  left: 82%;
+}
+
+.advisor-node--left {
+  top: 44%;
+  left: 5%;
+}
+
+.advisor-node--right {
+  top: 44%;
+  right: 4%;
+}
+
+.advisor-node--bottom {
+  bottom: 7%;
+  left: 82%;
+}
+
 .mercury-trend,
 .diligence-chart-line {
   position: absolute;
